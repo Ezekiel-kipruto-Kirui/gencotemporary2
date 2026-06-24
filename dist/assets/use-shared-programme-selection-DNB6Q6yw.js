@@ -1,0 +1,1 @@
+import{r as n}from"./vendor-react-BfORVUue.js";import{a2 as S,a3 as a}from"./index-B19aLFUP.js";const p=(o,c)=>{const{allowAll:l=!1,fallbackToAll:r=!1}=c??{},{selection:e,setSelection:s}=S(),t=n.useMemo(()=>a(e,o,{allowAll:l,fallbackToAll:r}),[o,l,r,e]);return n.useEffect(()=>{t!==e&&s(t)},[t,s,e]),[t,i=>{s(a(i,o,{allowAll:l,fallbackToAll:r}))}]};export{p as u};
